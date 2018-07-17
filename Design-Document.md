@@ -2,7 +2,7 @@
 Palettte is a web app that allows users to customize and name their own color palettes and share them with others.
 ​
 ## Audience
-Anyone who seeks aesthetically pleasing color palettes an be a user - including designers and artists.
+Anyone who seeks aesthetically pleasing color palettes can be a user - including designers and artists.
 ​
 ## Experience
 A user opens the web app and a dashboard of palettes appears. They can like others' palettes and share their own.
