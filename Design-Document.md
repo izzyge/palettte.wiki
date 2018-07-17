@@ -13,13 +13,13 @@ A user opens the web app and a dashboard of palettes appears. They can like othe
 Posts
 ​
 ## Views
-Home
-New Post
+Home 
+New Post 
 ​
 ## Routes
 Home
 - GET `/`
-New Post
+New Post 
 - GET `/new`
 - POST `/:id`
 
